@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Taste Chem is a B2B supplier of liquid and powder flavours for food manufacturers and businesses in Pakistan.">
+<title>Taste Chem | B2B Food Flavour Supplier</title>
+<style>
+:root{--ink:#172a27;--muted:#61716d;--green:#176b50;--lime:#b9d96b;--cream:#f7f8f2;--line:#e4e9e2;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:1.35rem;letter-spacing:-.04em}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--green);display:grid;place-items:center;color:white;font-weight:900;font-size:1.2rem}
+.brand small{display:block;font-size:.62rem;letter-spacing:.16em;color:var(--muted);font-weight:700;margin-top:-4px}
+nav{display:flex;gap:25px;align-items:center;font-size:.9rem;font-weight:650;color:#42534e}
+nav a:hover{color:var(--green)}.nav-cta,.btn{background:var(--green);color:#fff;padding:12px 19px;border-radius:8px;font-weight:700;display:inline-block}
+.menu{display:none;background:none;border:0;font-size:1.5rem;color:var(--ink)}
+.hero{background:linear-gradient(115deg,#f3f7ed 0%,#f8faf5 54%,#e9f1df 100%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;padding:86px 0 92px}
+.eyebrow{color:var(--green);font-size:.76rem;letter-spacing:.18em;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,5.6vw,5.1rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0 22px;max-width:680px}
+h1 span{color:var(--green)}.lead{font-size:1.12rem;color:#586a63;max-width:570px;margin-bottom:30px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.btn.secondary{background:#fff;color:var(--green);border:1px solid #cbd8c9}
+.hero-art{min-height:390px;position:relative;display:grid;place-items:center}
+.orb{width:min(390px,85vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,#e5f1c8,#b8d58a 58%,#7da76a);position:relative;box-shadow:inset -20px -24px 50px #557e4c33,0 30px 60px #496c3b22}
+.bottle{position:absolute;left:50%;top:50%;transform:translate(-50%,-48%);width:112px;height:210px;border-radius:25px 25px 18px 18px;background:linear-gradient(90deg,#e6f0db,#fff 45%,#d8e6cf);border:2px solid #fff;box-shadow:0 20px 35px #284b2e38}
+.bottle:before{content:"";position:absolute;width:48px;height:38px;background:#315e49;top:-38px;left:30px;border-radius:7px 7px 2px 2px}
+.bottle:after{content:"TASTE\\A CHEM";white-space:pre;position:absolute;left:10px;right:10px;top:76px;text-align:center;padding:14px 0;color:var(--green);font-weight:900;font-size:14px;letter-spacing:.08em;border-top:1px solid #bfd0b9;border-bottom:1px solid #bfd0b9}
+.floating{position:absolute;background:#fff;padding:13px 17px;border-radius:12px;box-shadow:0 12px 30px #243b2b18;font-size:.85rem;font-weight:750}
+.f1{top:13%;left:2%}.f2{bottom:13%;right:0}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#8eae43;margin-right:7px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:27px 0;border-bottom:1px solid var(--line)}
+.stat strong{display:block;font-size:1.04rem}.stat span{color:var(--muted);font-size:.85rem}
+section{padding:84px 0}.section-head{max-width:700px;margin-bottom:38px}.section-head h2{font-size:clamp(2rem,3.5vw,3.1rem);letter-spacing:-.045em;line-height:1.1;margin:12px 0}.section-head p{color:var(--muted);font-size:1.02rem}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{border:1px solid var(--line);border-radius:16px;padding:30px;background:#fff;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 16px 35px #1b392516}
+.card-icon{width:54px;height:54px;border-radius:15px;background:#edf4e5;display:grid;place-items:center;font-size:1.6rem;margin-bottom:20px}
+.card h3{font-size:1.45rem;margin:0 0 9px}.card p{color:var(--muted);margin:0 0 17px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:.78rem;background:#f2f5ef;padding:7px 10px;border-radius:6px;color:#496052;font-weight:650}
+.soft{background:var(--cream)}.industry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.industry{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;font-weight:750}.industry span{display:block;font-size:1.45rem;margin-bottom:12px}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+.about-panel{background:linear-gradient(145deg,#164f3d,#26785a);color:white;padding:38px;border-radius:18px;min-height:310px;display:flex;flex-direction:column;justify-content:space-between}
+.about-panel .big{font-size:2.4rem;line-height:1.1;font-weight:850;letter-spacing:-.04em}.about-panel p{color:#d8e8df}
+.about-copy h2{font-size:2.5rem;line-height:1.1;letter-spacing:-.04em;margin:12px 0 18px}.about-copy p{color:var(--muted)}
+.contact{background:#172f29;color:white}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px}.contact h2{font-size:2.8rem;line-height:1.05;letter-spacing:-.04em;margin:12px 0 18px}.contact p{color:#c6d5ce}.address{margin-top:28px;padding-top:22px;border-top:1px solid #ffffff2b}.address strong{display:block;color:#fff;margin-bottom:7px}
+.contact-card{background:#fff;color:var(--ink);padding:28px;border-radius:15px}.contact-card h3{margin:0 0 8px;font-size:1.3rem}.contact-card p{color:var(--muted);font-size:.9rem}
+label{display:block;font-size:.84rem;font-weight:700;margin:14px 0 6px}input,textarea,select{width:100%;padding:12px 13px;border:1px solid #dce4dc;border-radius:7px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:100px;resize:vertical}.contact-card button{margin-top:16px;border:0;cursor:pointer;font:inherit}
+footer{background:#10251f;color:#d8e3dd;padding:25px 0;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:.78rem;color:#a9bbb2;margin-top:12px}
+@media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:20px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}.nav-cta{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{padding:65px 0 55px;gap:20px}.hero-art{min-height:320px}.stats{grid-template-columns:1fr;gap:12px}.industry-grid{grid-template-columns:repeat(2,1fr)}section{padding:65px 0}}
+@media(max-width:540px){.cards,.industry-grid{grid-template-columns:1fr}.hero-art{min-height:280px}.orb{width:260px}.bottle{transform:translate(-50%,-48%) scale(.8)}.floating{font-size:.75rem}.f1{left:0}.f2{right:0}.contact h2{font-size:2.3rem}}
+
+/* Editorial B2B redesign: premium food-ingredient supplier aesthetic */
+:root{--ink:#142b35;--muted:#62747a;--green:#087b70;--lime:#c4dc72;--cream:#f4f7f5;--line:#e1e8e5}
+.brand .mark{background:#087b70;border-radius:50%}
+.hero{background:#edf3f0}
+.hero-grid{grid-template-columns:1fr 1.05fr;gap:48px;padding:72px 0 78px}
+h1{font-size:clamp(3rem,5.2vw,5rem);max-width:630px}
+.hero-art.photo-hero{min-height:475px;border-radius:4px;overflow:hidden;background:linear-gradient(0deg,rgba(8,35,37,.56),rgba(8,35,37,.02) 62%),url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=85') center/cover;box-shadow:0 24px 55px #183c3420}
+.hero-art .orb{display:none}
+.photo-caption{position:absolute;left:30px;bottom:28px;color:#fff;display:flex;flex-direction:column;gap:8px;max-width:340px}
+.photo-caption span{font-size:.7rem;letter-spacing:.18em;font-weight:800}
+.photo-caption strong{font-size:2rem;line-height:1.08;letter-spacing:-.035em}
+.floating{border-radius:3px;box-shadow:0 12px 28px #142b3526}
+.f1{top:22px;left:22px}.f2{bottom:24px;right:22px}
+.stats{border-bottom:1px solid var(--line);padding:25px 0}
+.stat strong{color:#087b70;font-size:1.1rem}
+section{padding:88px 0}
+.section-head h2,.about-copy h2{color:#142b35}
+.card{padding:0;border:1px solid #e0e8e4;border-radius:4px;overflow:hidden}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 38px #183c3418}
+.product-card{display:grid;grid-template-columns:.9fr 1.1fr;min-height:320px}
+.product-photo{min-height:320px;background-size:cover;background-position:center}
+.liquid-photo{background-image:url('https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1000&q=85')}
+.powder-photo{background-image:url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1000&q=85')}
+.product-card-copy{padding:28px 26px}
+.product-card-copy h3{font-size:1.65rem;margin:10px 0}
+.text-link{display:inline-block;margin-top:20px;color:#087b70;font-weight:800;font-size:.9rem}
+.solutions-band{background:#143c3b;color:#fff;padding:55px 0}
+.solutions-grid{display:grid;grid-template-columns:1.1fr 1fr auto;gap:36px;align-items:center}
+.solutions-grid h2{font-size:2.25rem;line-height:1.08;letter-spacing:-.04em;margin:10px 0 0}
+.solutions-grid p{color:#d2e0db;margin:0}
+.solutions-band .btn.secondary{white-space:nowrap;border:0}
+.industry-grid{grid-template-columns:repeat(3,1fr)}
+.industry{border-radius:4px;padding:25px;background:#f5f8f6;border:1px solid #e4ebe7}
+.industry span{font-size:1.7rem}
+.about-panel{border-radius:4px;background:linear-gradient(145deg,#0c5651,#087b70)}
+.contact{background:#142f39}
+.contact-card{border-radius:4px}
+.btn,.nav-cta{border-radius:3px;background:#087b70}
+.btn.secondary{background:#fff;color:#087b70;border-color:#d4e0dc}
+footer{background:#0d222b}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art.photo-hero{min-height:350px}.solutions-grid{grid-template-columns:1fr;gap:18px}.product-card{grid-template-columns:1fr}.product-photo{min-height:230px}}
+@media(max-width:540px){.hero-art.photo-hero{min-height:300px}.photo-caption strong{font-size:1.6rem}.product-photo{min-height:210px}}
+
+
+/* Taste Chem colour direction inspired by Kalle's blue, white and grey corporate identity */
+:root{
+  --ink:#18324b;
+  --muted:#657482;
+  --green:#0756a5;
+  --lime:#d7e8f7;
+  --cream:#f3f6f9;
+  --line:#dfe6ed;
+  --white:#ffffff;
+}
+body{color:#18324b;background:#fff}
+.brand .mark{background:#0756a5;border-radius:2px}
+.brand small{color:#728092}
+nav a:hover{color:#0756a5}
+.nav-cta,.btn{background:#0756a5;color:#fff}
+.btn.secondary{background:#fff;color:#0756a5;border:1px solid #b9c9d8}
+.hero{background:linear-gradient(115deg,#f1f5f9 0%,#fff 55%,#e8f1f9 100%)}
+.eyebrow{color:#0756a5}
+h1 span{color:#0756a5}
+.stat strong{color:#0756a5}
+.card-icon{background:#eaf2fa}
+.tag{background:#eff3f7;color:#4d6174}
+.text-link{color:#0756a5}
+.solutions-band{background:#0756a5;color:#fff}
+.solutions-grid .eyebrow{color:#d5e9fb!important}
+.solutions-grid p{color:#e0ebf5}
+.solutions-band .btn.secondary{background:#fff;color:#0756a5}
+.industry{background:#f4f7fa;border-color:#e1e8ef}
+.about-panel{background:linear-gradient(145deg,#12385d,#0756a5)}
+.about-panel .eyebrow{color:#d5e9fb!important}
+.contact{background:#18324b;color:#fff}
+.contact-card{background:#fff;color:#18324b}
+.contact-card input:focus,.contact-card textarea:focus,.contact-card select:focus{outline:2px solid #8ab6df;border-color:#0756a5}
+.contact-card .btn{background:#0756a5}
+footer{background:#10263b}
+a:hover{transition:color .15s ease}
+
+
+/* Calanus-inspired palette: ocean blue, turquoise, restrained coral-red accent, white */
+:root{
+  --ink:#15354b;
+  --muted:#617985;
+  --green:#087f9b;
+  --lime:#d9f0ee;
+  --cream:#f2f8fa;
+  --line:#dce8ec;
+  --white:#ffffff;
+}
+body{color:#15354b;background:#fff}
+.brand .mark{background:#e64b45;color:#fff;border-radius:50%}
+.brand small{color:#6a818b}
+nav a:hover{color:#078ca6}
+.nav-cta,.btn{background:#087f9b;color:#fff}
+.btn.secondary{background:#fff;color:#087f9b;border:1px solid #b9d5dc}
+.hero{background:linear-gradient(115deg,#eef7f8 0%,#fff 53%,#e5f3f5 100%)}
+.eyebrow{color:#078ca6}
+h1 span{color:#078ca6}
+.stat strong{color:#087f9b}
+.card-icon{background:#e6f4f5}
+.tag{background:#eef6f7;color:#456575}
+.text-link{color:#078ca6}
+.solutions-band{background:#075b78;color:#fff}
+.solutions-grid .eyebrow{color:#bfe9eb!important}
+.solutions-grid p{color:#d8ecef}
+.solutions-band .btn.secondary{background:#fff;color:#075b78}
+.industry{background:#f1f7f8;border-color:#dce9eb}
+.about-panel{background:linear-gradient(145deg,#064d70,#078ca6)}
+.about-panel .eyebrow{color:#bfe9eb!important}
+.contact{background:#15354b;color:#fff}
+.contact-card{background:#fff;color:#15354b}
+.contact-card input:focus,.contact-card textarea:focus,.contact-card select:focus{outline:2px solid #8bd0d7;border-color:#078ca6}
+.contact-card .btn{background:#087f9b}
+footer{background:#102b3d}
+
+
+/* Taste Chem requested palette: yellow, blue, and red */
+:root{
+  --ink:#18324b;
+  --muted:#657482;
+  --green:#0756a5;
+  --lime:#ffd447;
+  --cream:#fff9e8;
+  --line:#e4e8ed;
+  --white:#ffffff;
+}
+body{color:#18324b;background:#fff}
+.brand .mark{background:#e32636;color:#fff;border-radius:3px}
+.brand small{color:#728092}
+nav a:hover{color:#0756a5}
+.nav-cta,.btn{background:#0756a5;color:#fff}
+.btn.secondary{background:#fff;color:#0756a5;border:1px solid #c8d5e1}
+.hero{background:linear-gradient(115deg,#fff8dc 0%,#fff 54%,#edf4fb 100%)}
+.eyebrow{color:#0756a5}
+h1 span{color:#e32636}
+.stat strong{color:#0756a5}
+.card-icon{background:#fff2bf}
+.tag{background:#fff7df;color:#526273}
+.text-link{color:#0756a5}
+.solutions-band{background:#0756a5;color:#fff;border-top:7px solid #ffd447}
+.solutions-grid .eyebrow{color:#ffe58a!important}
+.solutions-grid p{color:#e0ebf5}
+.solutions-band .btn.secondary{background:#ffd447;color:#18324b;border:0}
+.industry{background:#f4f7fa;border-color:#e1e8ef}
+.about-panel{background:linear-gradient(145deg,#12385d,#0756a5);border-top:7px solid #e32636}
+.about-panel .eyebrow{color:#ffe58a!important}
+.contact{background:#18324b;color:#fff;border-top:7px solid #ffd447}
+.contact-card{background:#fff;color:#18324b}
+.contact-card input:focus,.contact-card textarea:focus,.contact-card select:focus{outline:2px solid #ffd447;border-color:#0756a5}
+.contact-card .btn{background:#e32636}
+footer{background:#10263b;border-top:5px solid #ffd447}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav">
+  <a class="brand" href="#home"><span class="mark">T</span><span>TASTE CHEM<small>B2B FOOD FLAVOUR SUPPLIER</small></span></a>
+  <nav>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#products">Our Flavours</a><a href="#industries">Industries</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Request an Enquiry</a>
+  <button class="menu" aria-label="Toggle navigation" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow">B2B food flavour supply · Karachi, Pakistan</div>
+    <h1>Make every product <span>memorable.</span></h1>
+    <p class="lead">Your business-to-business supply partner for liquid and powder flavours. Taste Chem works with food manufacturers, processors and commercial food businesses to help source flavour solutions for production.</p>
+    <div class="actions"><a class="btn" href="#products">Explore Our Flavours</a><a class="btn secondary" href="#contact">Contact Taste Chem</a></div>
+  </div>
+  <div class="hero-art photo-hero" aria-label="Colourful food ingredients and prepared foods"><div class="photo-caption"><span>FLAVOUR INSPIRATION</span><strong>Ideas that bring products to life.</strong></div><div class="floating f1"><i class="dot"></i>Liquid Flavours</div><div class="floating f2"><i class="dot"></i>Powder Flavours</div></div>
+</div></section>
+<div class="wrap"><div class="stats"><div class="stat"><strong>Liquid Flavours</strong><span>Flavour formats for suitable food applications</span></div><div class="stat"><strong>Powder Flavours</strong><span>Dry flavour formats for suitable formulations</span></div><div class="stat"><strong>Karachi, Pakistan</strong><span>Serving food-industry customers</span></div></div></div>
+<section id="about"><div class="wrap about-grid">
+  <div class="about-panel"><div class="eyebrow" style="color:#cce49b">About Taste Chem</div><div class="big">Flavouring ideas for food makers.</div><p>A focused supplier for businesses looking to source flavour solutions.</p></div>
+  <div class="about-copy"><div class="eyebrow">Who we are</div><h2>Your flavour supply partner.</h2><p>Taste Chem is a Karachi-based B2B supplier of flavours for the food industry. We supply liquid and powder flavour formats to businesses involved in food manufacturing and processing.</p><p>We focus on business customers seeking flavour ingredients for commercial production. Contact our team to discuss your required flavour profile, format, application and supply needs.</p><a class="btn" href="#contact">Discuss Your Requirements</a></div>
+</div></section>
+<section class="soft" id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">Our product formats</div><h2>Flavour options for your formulations.</h2><p>Choose the format that best suits your process and application. Specific flavour availability and suitability can be discussed with our team.</p></div>
+<div class="cards">
+  <article class="card product-card"><div class="product-photo liquid-photo"></div><div class="product-card-copy"><div class="eyebrow">PRODUCT FORMAT 01</div><h3>Liquid Flavours</h3><p>Flavour solutions for beverage, dairy, bakery and confectionery manufacturers. Discuss the flavour profile and application requirements with our team.</p><div class="tags"><span class="tag">Beverages</span><span class="tag">Dairy</span><span class="tag">Bakery</span><span class="tag">Confectionery</span></div><a class="text-link" href="#contact">Enquire about liquid flavours →</a></div></article>
+  <article class="card product-card"><div class="product-photo powder-photo"></div><div class="product-card-copy"><div class="eyebrow">PRODUCT FORMAT 02</div><h3>Powder Flavours</h3><p>Dry flavour formats for seasoning, snack, instant mix and other food manufacturing applications.</p><div class="tags"><span class="tag">Seasonings</span><span class="tag">Snacks</span><span class="tag">Instant mixes</span><span class="tag">Dry blends</span></div><a class="text-link" href="#contact">Enquire about powder flavours →</a></div></article>
+</div></div></section>
+<section class="solutions-band"><div class="wrap solutions-grid"><div><div class="eyebrow" style="color:#cce49b">A partner to food businesses</div><h2>From flavour selection to your production line.</h2></div><p>We work with business customers to understand the intended food application, preferred flavour format and product requirements — then discuss suitable supply options.</p><a class="btn secondary" href="#contact">Start a B2B enquiry</a></div></section>
+<section id="industries"><div class="wrap"><div class="section-head"><div class="eyebrow">Applications</div><h2>Supporting a range of food sectors.</h2><p>Illustrative application areas for flavour sourcing. Final suitability depends on the product formulation and processing conditions.</p></div>
+<div class="industry-grid">
+  <div class="industry"><span>🥤</span>Beverages</div><div class="industry"><span>🥛</span>Dairy & Desserts</div><div class="industry"><span>🍞</span>Bakery</div><div class="industry"><span>🍬</span>Confectionery</div><div class="industry"><span>🍿</span>Snacks & Seasonings</div><div class="industry"><span>🍜</span>Instant & Savoury Foods</div>
+</div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid">
+  <div><div class="eyebrow" style="color:#b9d96b">Get in touch</div><h2>Let's discuss your flavour requirements.</h2><p>For business enquiries, product sourcing and commercial supply discussions, contact the Taste Chem team.</p><div class="address"><strong>Office Address</strong><p># 304, Chaudry Chambers<br>Dr. Ziauddin Ahmed Road<br>Karachi, Pakistan</p><p><strong>Email</strong><a href="mailto:jaf@tastechem.com.pk">jaf@tastechem.com.pk</a></p><p><strong>Website</strong><a href="https://www.tastechem.com.pk" target="_blank" rel="noopener">www.tastechem.com.pk</a></p></div></div>
+  <div class="contact-card"><h3>Send an enquiry</h3><p>For food manufacturers, processors and commercial buyers. Complete the details below to prepare your business enquiry.</p>
+    <form id="enquiryForm">
+      <label for="name">Your name</label><input id="name" name="name" required placeholder="Name">
+      <label for="company">Company</label><input id="company" name="company" placeholder="Company name">
+      <label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@company.com">
+      <label for="format">Flavour format</label><select id="format" name="format"><option>Liquid flavours</option><option>Powder flavours</option><option>Both</option><option>Not sure yet</option></select>
+      <label for="message">Your requirements</label><textarea id="message" name="message" placeholder="Tell us about the flavour or application you are sourcing..."></textarea>
+      <button class="btn" type="submit">Send Business Enquiry</button>
+      <div class="note" id="formNote">Submitting opens your email application with the enquiry addressed to jaf@tastechem.com.pk.</div>
+    </form>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Taste Chem. All rights reserved.</span><span><a href="mailto:jaf@tastechem.com.pk">jaf@tastechem.com.pk</a> · <a href="https://www.tastechem.com.pk" target="_blank" rel="noopener">www.tastechem.com.pk</a></span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiryForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const d = new FormData(this);
+  const subject = encodeURIComponent('Business Enquiry - Taste Chem');
+  const body = encodeURIComponent(
+    'Name: ' + (d.get('name') || '') + '\n' +
+    'Company: ' + (d.get('company') || '') + '\n' +
+    'Email: ' + (d.get('email') || '') + '\n' +
+    'Flavour format: ' + (d.get('format') || '') + '\n' +
+    'Requirements: ' + (d.get('message') || '')
+  );
+  window.location.href = 'mailto:jaf@tastechem.com.pk?subject=' + subject + '&body=' + body;
+});
+</script>
+</body></html>
